@@ -5,7 +5,7 @@
  * Reads public/posts/index.json + the markdown files in public/posts/ and
  * emits a valid RSS 2.0 feed to public/rss.xml.
  *   channel title: locus-x64 — security research notes
- *   channel link:  https://locus-x64.github.io/
+ *   channel link:  https://locus-x64.cc/
  *   item title/date/link/description from post metadata + excerpt; pubDate
  *   is the post date, falling back to the markdown file's mtime.
  *
@@ -21,10 +21,12 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const POSTS_DIR = path.join(ROOT, 'public', 'posts')
 const OUT_FILE = path.join(ROOT, 'public', 'rss.xml')
 
-const SITE_URL = 'https://locus-x64.github.io'
+const SITE_URL = 'https://locus-x64.cc'
+// GUIDs keep the pre-migration domain so feed readers don't see every post as new.
+const GUID_BASE_URL = 'https://locus-x64.github.io'
 const CHANNEL_TITLE = 'locus-x64 · security research notes'
 const CHANNEL_DESCRIPTION =
-  'Vulnerability research, exploit development and reverse engineering notes by Ali Raza (locus-x64).'
+  'Agentic security research notes by Ali Raza (locus-x64): how AI agents, MCP servers and the tools they call break, and the runtime security that stops them.'
 
 function escapeXml(value) {
   return String(value)
@@ -88,11 +90,13 @@ async function main() {
     const description =
       String(post.excerpt ?? '').trim() || markdownExcerpt(markdown) || title
     const link = `${SITE_URL}/blog/${slug}`
+    const guid = `${GUID_BASE_URL}/blog/${slug}`
     const tags = Array.isArray(post.tags) ? post.tags.map(String) : []
 
     items.push({
       title,
       link,
+      guid,
       description,
       pubDate,
       tags,
@@ -111,7 +115,7 @@ async function main() {
         `    <item>\n` +
         `      <title>${escapeXml(item.title)}</title>\n` +
         `      <link>${escapeXml(item.link)}</link>\n` +
-        `      <guid isPermaLink="true">${escapeXml(item.link)}</guid>\n` +
+        `      <guid isPermaLink="true">${escapeXml(item.guid)}</guid>\n` +
         `      <pubDate>${item.pubDate.toUTCString()}</pubDate>\n` +
         `      <description>${escapeXml(item.description)}</description>\n` +
         categories +

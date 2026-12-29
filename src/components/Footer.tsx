@@ -65,8 +65,8 @@ export default function Footer() {
           <div>
             <Wordmark className="text-[16px] font-semibold" />
             <p className="mt-2 max-w-sm text-caption text-ink-muted">
-              Vulnerability research, exploit development, and reverse engineering notes by Ali
-              Raza.
+              Agentic security research notes by Ali Raza: how AI agents break, and the runtime
+              security that stops them.
             </p>
             <nav aria-label="Footer" className="mt-4 flex flex-wrap gap-x-4 gap-y-1">
               {SITEMAP.map((item) => (
@@ -103,7 +103,7 @@ export default function Footer() {
             <span aria-hidden="true" className="mx-2">
               ·
             </span>
-            All opinions are my own
+            Opinions are my own, not my employer's
           </p>
           <BackToTop />
         </div>

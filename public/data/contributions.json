@@ -1,43 +1,72 @@
 {
-  "generatedAt": "2026-08-28T21:43:41.194Z",
+  "generatedAt": "2026-12-29T12:58:05.741Z",
   "username": "locus-x64",
   "items": [
     {
+      "id": "ghsa:GHSA-5hgv-5fqg-8vcr",
+      "type": "advisory",
+      "title": "Out-of-bounds read in iso14229 RequestFileTransfer (SID 0x38) via uint16_t wraparound of the file-path length",
+      "summary": "Handle_0x38_RequestFileTransfer in the iso14229 UDS server computes the file-path field offset as a 16-bit value, so a file_path_len of 0xFFFC-0xFFFF wraps the offset and bypasses the only length check. The application's RequestFileTransfer callback then reads up to 64 KB past the receive buffer, crashing diagnostic servers or disclosing memory on bare-metal MCUs.",
+      "repo": "driftregion/iso14229",
+      "url": "https://github.com/driftregion/iso14229/security/advisories/GHSA-5hgv-5fqg-8vcr",
+      "date": "2026-09-27",
+      "cveId": "CVE-2026-111282",
+      "ghsaId": "GHSA-5hgv-5fqg-8vcr",
+      "severity": "high",
+      "cvss": 8.2,
+      "state": "published",
+      "tags": [
+        "Advisory",
+        "CVE",
+        "High",
+        "Integer Wraparound",
+        "OOB Read",
+        "C",
+        "driftregion"
+      ]
+    },
+    {
       "id": "ghsa:GHSA-fpc4-x22x-vhwx",
       "type": "advisory",
-      "title": "Agno's PythonTools in libs/agno/agno/tools/python.py contains a path traversal vulnerability that...",
-      "summary": "Agno's PythonTools in libs/agno/agno/tools/python.py contains a path traversal vulnerability that allows attackers to read, write, or execute arbitrary files by supplying parent-directory traversal sequences in the file_name argument passe…",
-      "repo": "",
+      "title": "Path traversal in Agno PythonTools: arbitrary file read/write and code execution",
+      "summary": "Agno's PythonTools in libs/agno/agno/tools/python.py contains a path traversal vulnerability that allows attackers to read, write, or execute arbitrary files by supplying parent-directory traversal sequences in the file_name argument passed to read_file, save_to_file, or run_python_file tool actions, either via direct tool invocation or via prompt injection embedded in agent-processed content.",
+      "repo": "agno-agi/agno",
       "url": "https://github.com/advisories/GHSA-fpc4-x22x-vhwx",
       "date": "2026-08-20T00:35:09Z",
       "cveId": "CVE-2026-76832",
       "ghsaId": "GHSA-fpc4-x22x-vhwx",
       "severity": "high",
-      "cvss": 8.8,
+      "cvss": 8.5,
       "state": "published",
       "tags": [
         "Advisory",
         "CVE",
-        "High"
+        "High",
+        "Path Traversal",
+        "Python",
+        "agno-agi"
       ]
     },
     {
       "id": "libjxl:pr-4885-cwe-681",
       "type": "advisory",
       "title": "libjxl: Box size truncation on 32-bit platforms (CWE-681)",
-      "summary": "Incorrect conversion between numeric types (CWE-681) in libjxl truncates JPEG XL box sizes on 32-bit platforms. Reported to the libjxl project and fixed in PR #4885 (commit 8033357), merged 01 Jul 2026.",
+      "summary": "Incorrect conversion between numeric types (CWE-681) in libjxl truncates JPEG XL box sizes on 32-bit platforms (CVE-2026-82522). Reported to the libjxl project and fixed in PR #4885 (commit 8033357), merged 01 Jul 2026.",
       "repo": "libjxl/libjxl",
       "url": "https://github.com/libjxl/libjxl/pull/4885/changes/8033357711adea6bcd8d75097996dad028486fff",
       "date": "2026-07-01",
+      "cveId": "CVE-2026-82522",
       "state": "published",
       "severity": "unknown",
       "tags": [
         "Advisory",
+        "CVE",
         "CWE-681",
         "Integer Truncation",
         "C++",
         "libjxl"
-      ]
+      ],
+      "relatedPostSlug": "cve-2026-82522"
     },
     {
       "id": "ghsa:GHSA-f78v-p5hx-m7hh",

@@ -93,15 +93,23 @@ function Intro() {
       </div>
 
       <motion.p {...anim(120)} className="mt-3 font-mono text-[14px] text-ink-muted">
-        @locus-x64 · independent security researcher
+        @locus-x64
+        {' · Agentic Security Engineer at '}
+        <a
+          href="https://bluerock.io"
+          target="_blank"
+          rel="noreferrer"
+          className="underline decoration-border underline-offset-4 transition-colors duration-150 hover:text-ink"
+        >
+          BlueRock
+        </a>
       </motion.p>
 
       <motion.p
         {...anim(180)}
         className="mt-5 max-w-[38ch] font-serif text-lede-sm italic text-ink/85 dark:text-ink-secondary sm:text-lede"
       >
-        I break software to understand it: vulnerability research, exploit development, and
-        reverse engineering across userland, kernel, and baseband.
+        I find where AI agents break: the MCP servers, the tools they call, and what it takes to stop the wrong action before it lands. Roots in kernel, userland and baseband exploitation.
       </motion.p>
 
       <motion.div {...anim(240)} className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">

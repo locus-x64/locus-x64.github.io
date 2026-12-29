@@ -26,7 +26,7 @@ import { cn } from '@/lib/utils'
  */
 
 const EASE = [0.22, 1, 0.36, 1] as [number, number, number, number]
-const SITE_URL = 'https://locus-x64.github.io'
+const SITE_URL = 'https://locus-x64.cc'
 const WIDE_QUERY = '(min-width: 1100px)'
 
 /* ---------------- hooks ---------------- */
@@ -78,7 +78,7 @@ function useDocumentMeta(post: Post | null) {
 
     return () => {
       const siteDesc =
-        'Vulnerability research, exploit development, and reverse engineering notes by Ali Raza.'
+        'Agentic security research notes by Ali Raza: how AI agents, MCP servers and the tools they call break, and the runtime security that stops them.'
       document.title = 'locus-x64 | Security Researcher'
       setMeta('name', 'description', siteDesc)
       setMeta('property', 'og:type', 'website')

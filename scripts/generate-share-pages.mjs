@@ -4,7 +4,7 @@ import path from 'node:path'
 const projectRoot = process.cwd()
 const postsIndexPath = path.join(projectRoot, 'public', 'posts', 'index.json')
 const outputRoot = path.join(projectRoot, 'public', 'blog')
-const siteUrl = process.env.SITE_URL || 'https://locus-x64.github.io'
+const siteUrl = process.env.SITE_URL || 'https://locus-x64.cc'
 const defaultImage = `${siteUrl}/logo512.png`
 
 function escapeHtml(value) {

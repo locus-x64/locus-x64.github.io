@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils'
 /**
  * Contributions (/contributions) — contributions.md.
  * Quiet ledger of published security advisories rendered from
- * /contributions/index.json. Header (H1 + description + computed stat
+ * /data/contributions.json. Header (H1 + description + computed stat
  * line), ghost sort dropdown, year-grouped hairline-separated
  * ContributionItem rows, "Show all" reveal. URL state: ?sort=asc.
  * Motion is subtle fades/rises only (150–300ms, §5 easing).

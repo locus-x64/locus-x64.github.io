@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 /**
- * Fetches OSS contributions and writes public/contributions/index.json.
+ * Fetches OSS contributions and writes public/data/contributions.json.
+ * (Lives under /data/ — a /contributions/index.json path collides with the
+ * SPA's /contributions route.)
  *
  * Sources (auto-updated):
  *   1. Curated GHSA list  →  GET /advisories/{ghsa_id}   (one global lookup each)
@@ -26,8 +28,8 @@ import path from 'node:path'
 const projectRoot = process.cwd()
 const username = process.env.GITHUB_USERNAME || 'locus-x64'
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
-const outDir = path.join(projectRoot, 'public', 'contributions')
-const outFile = path.join(outDir, 'index.json')
+const outDir = path.join(projectRoot, 'public', 'data')
+const outFile = path.join(outDir, 'contributions.json')
 const overridesPath = path.join(projectRoot, 'scripts', 'contributions-overrides.json')
 const postsIndexPath = path.join(projectRoot, 'public', 'posts', 'index.json')
 

@@ -5,9 +5,11 @@ import { SearchX } from 'lucide-react'
 import Fuse from 'fuse.js'
 import SearchInput from '@/components/SearchInput'
 import PostListItem from '@/components/PostListItem'
+import ExternalPostCard from '@/components/ExternalPostCard'
 import TagFilterChip from '@/components/blog/TagFilterChip'
 import { loadPosts, searchRecords } from '@/lib/posts'
 import type { PostMeta, SearchRecord } from '@/lib/posts'
+import { EXTERNAL_POSTS } from '@/lib/externalPosts'
 
 /**
  * Blog (/blog) — blog.md. The complete, filterable archive: quiet search
@@ -273,8 +275,8 @@ export default function Blog() {
           {...headerAnim(60)}
           className="mt-3 max-w-[60ch] text-[15.5px] leading-[1.65] text-ink-secondary"
         >
-          Long-form writeups on vulnerability research, exploit development, and reverse
-          engineering: root-cause analysis, PoCs, and techniques.
+          Long-form writeups on agentic security, vulnerability research, exploit
+          development, and reverse engineering: root-cause analysis, PoCs, and techniques.
         </motion.p>
         {metaLine && (
           <motion.p {...headerAnim(120)} className="mt-2 font-mono text-[12.5px] text-ink-muted">
@@ -423,6 +425,32 @@ export default function Blog() {
           )}
         </section>
       )}
+
+      {/* Section 4 — external writing (cards open the original posts) */}
+      <section className="hairline-t pb-16 pt-10" aria-label="Posts on the BlueRock blog">
+        <motion.div
+          initial={false}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.3, ease: EASE }}
+        >
+          <div className="mb-2 flex items-baseline justify-between">
+            <h2 className="font-display text-h2-sm text-ink sm:text-h2">
+              On the BlueRock blog
+            </h2>
+            <span className="font-mono text-[12.5px] text-ink-muted">bluerock.io</span>
+          </div>
+          <p className="mb-6 max-w-[60ch] text-[14px] leading-[1.6] text-ink-muted">
+            Posts I wrote for my employer's blog. Each card opens the original on
+            bluerock.io.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {EXTERNAL_POSTS.map((post) => (
+              <ExternalPostCard key={post.url} post={post} />
+            ))}
+          </div>
+        </motion.div>
+      </section>
     </div>
   )
 }

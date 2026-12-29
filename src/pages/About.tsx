@@ -26,6 +26,11 @@ const REPO_URL = 'https://github.com/locus-x64/locus-x64.github.io'
 
 const FOCUS_AREAS: { term: string; definition: string }[] = [
   {
+    term: 'Agentic Security',
+    definition:
+      'MCP servers, agent frameworks and tool execution: sandbox escapes, path traversal, unsafe exec and deserialization.',
+  },
+  {
     term: 'Vulnerability Research',
     definition:
       'Root-cause analysis and n-day reconstruction: baseband firmware, C libraries, deserialization paths.',
@@ -187,7 +192,7 @@ export default function About() {
             @locus-x64
           </motion.p>
           <motion.p {...rise(0.2)} className="mt-1.5 text-[15.5px] text-ink-secondary">
-            Independent security researcher.
+            Agentic Security Engineer at BlueRock.
           </motion.p>
         </div>
       </header>
@@ -196,23 +201,24 @@ export default function About() {
       <section className="hairline-t py-8">
         <div className="max-w-reading text-body-sm text-ink sm:text-body">
           <motion.p {...inView(0)}>
-            I'm Ali Raza. I do vulnerability research, exploit development, and
-            reverse engineering. Most of my time goes into reading other people's
-            code and firmware: C/C++ userland, the Linux kernel, and cellular
-            basebands.
+            I'm Ali Raza. I work on agentic security at BlueRock: how AI agents,
+            MCP servers and agent frameworks break, and what an attacker gets when
+            they do — work that feeds BlueRock's runtime security, built into the
+            infrastructure agents run on, so every action an agent takes is visible
+            and the wrong one can be stopped before it lands. I came to it from
+            memory corruption, the Linux kernel and cellular basebands.
           </motion.p>
           <motion.p {...inView(0.08)} className="mt-5">
-            My published work includes an n-day reconstruction of a Samsung Shannon
-            baseband heap overflow (CVE-2020-25279), an RCE in python-socketio's
-            pickle deserialization path (CVE-2025-61765), and arbitrary code
-            execution in zlog (CVE-2024-22857). I also build tooling, most
-            recently a taint-analysis engine for Python, and contribute patches
-            and advisories back to open source.
+            Recent work includes code execution in AWS's diagram MCP server, and
+            path traversals in Agno (CVE-2026-76832), OpenClaw (CVE-2026-26972)
+            and MindsDB (CVE-2025-68472). Before that: a libcap privilege
+            escalation (CVE-2026-4878), RCE in python-socketio (CVE-2025-61765)
+            and code execution in zlog (CVE-2024-22857).
           </motion.p>
           <motion.p {...inView(0.16)} className="mt-5">
             This site is where I write things down: root-cause analyses,
             exploitation techniques, and the occasional how-to. Everything here is
-            my own work and my own opinion.
+            my own work. Opinions are my own, not my employer's.
           </motion.p>
         </div>
       </section>

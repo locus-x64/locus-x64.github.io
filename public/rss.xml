@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>locus-x64 · security research notes</title>
-    <link>https://locus-x64.github.io/</link>
-    <atom:link href="https://locus-x64.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Vulnerability research, exploit development and reverse engineering notes by Ali Raza (locus-x64).</description>
+    <link>https://locus-x64.cc/</link>
+    <atom:link href="https://locus-x64.cc/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Agentic security research notes by Ali Raza (locus-x64): how AI agents, MCP servers and the tools they call break, and the runtime security that stops them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Sep 2026 12:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:58:05 GMT</lastBuildDate>
     <generator>locus-x64 generate-rss.mjs</generator>
     <item>
       <title>CVE-2026-82522: Phantom Box Injection in libjxl&apos;s Container Parser on 32-bit Platforms</title>
-      <link>https://locus-x64.github.io/blog/cve-2026-82522</link>
+      <link>https://locus-x64.cc/blog/cve-2026-82522</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/cve-2026-82522</guid>
       <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
       <description>A 64-to-32 bit integer truncation in libjxl&apos;s container box parser lets an attacker shift box boundaries on 32-bit builds, making the decoder parse attacker-controlled codestream bytes as phantom box headers and inject arbitrary Exif/XMP metadata.</description>
@@ -21,7 +21,7 @@
     </item>
     <item>
       <title>Call of the Death: An N-Day Walk Through a Samsung Baseband Heap Overflow (CVE-2020-25279)</title>
-      <link>https://locus-x64.github.io/blog/cve-2020-25279</link>
+      <link>https://locus-x64.cc/blog/cve-2020-25279</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/cve-2020-25279</guid>
       <pubDate>Mon, 22 Jun 2026 00:00:00 GMT</pubDate>
       <description>Reversing a Samsung Exynos (Shannon) baseband firmware to independently locate CVE-2020-25279, a missing Bearer Capability length check in the SETUP message parser that lets an oversized buffer be allocated and later overflow.</description>
@@ -32,7 +32,7 @@
     </item>
     <item>
       <title>Process Hijacking via pidfd: Stealing File Descriptors for Post-Exploitation Shells</title>
-      <link>https://locus-x64.github.io/blog/hijack-pidfd</link>
+      <link>https://locus-x64.cc/blog/hijack-pidfd</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/hijack-pidfd</guid>
       <pubDate>Wed, 04 Mar 2026 00:00:00 GMT</pubDate>
       <description>A technique for stealing file descriptors across process boundaries using Linux pidfd syscalls for post-exploitation shells on Android.</description>
@@ -41,7 +41,7 @@
     </item>
     <item>
       <title>CVE-2025-61765: RCE in Socket.IO via Pickle Deserialization</title>
-      <link>https://locus-x64.github.io/blog/cve-2025-61765</link>
+      <link>https://locus-x64.cc/blog/cve-2025-61765</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/cve-2025-61765</guid>
       <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
       <description>A Remote Code Execution vulnerability in python-socketio affecting multi-server deployments using message brokers. Caused by insecure deserialization where the library blindly unpickles data from shared message channels.</description>
@@ -52,7 +52,7 @@
     </item>
     <item>
       <title>Elixir Cross Referencer: Indexing and Auditing Source Code</title>
-      <link>https://locus-x64.github.io/blog/setup-elixir</link>
+      <link>https://locus-x64.cc/blog/setup-elixir</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/setup-elixir</guid>
       <pubDate>Wed, 27 Mar 2024 00:00:00 GMT</pubDate>
       <description>Explore source code in your browser - Particularly useful for the Linux kernel and other low-level projects in C/C++. A guide to setting up your own Elixir instance.</description>
@@ -62,7 +62,7 @@
     </item>
     <item>
       <title>CVE-2024-22857: Arbitrary Code Execution in zlog</title>
-      <link>https://locus-x64.github.io/blog/cve-2024-22857</link>
+      <link>https://locus-x64.cc/blog/cve-2024-22857</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/cve-2024-22857</guid>
       <pubDate>Sat, 09 Mar 2024 00:00:00 GMT</pubDate>
       <description>Heap-based buffer overflow in zlog versions 1.1.0 to 1.2.17 in zlog_rule_new(). An attacker can exploit this vulnerability to overwrite the zlog_record_fn record_func function pointer to achieve arbitrary code execution.</description>
@@ -72,7 +72,7 @@
     </item>
     <item>
       <title>Linux Kernel Compilation and Adding a Custom System Call</title>
-      <link>https://locus-x64.github.io/blog/linux-kernel-compilation</link>
+      <link>https://locus-x64.cc/blog/linux-kernel-compilation</link>
       <guid isPermaLink="true">https://locus-x64.github.io/blog/linux-kernel-compilation</guid>
       <pubDate>Wed, 13 Apr 2022 00:00:00 GMT</pubDate>
       <description>We can make changes to the Linux kernel and compile it to make a custom copy. Learn how to compile a kernel, add a custom system call, write a wrapper function, and create a man page.</description>

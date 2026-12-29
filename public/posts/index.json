@@ -7,7 +7,7 @@
     "date": "2026-09-04",
     "readingTime": 11,
     "tags": ["Vulnerability Research", "C", "Integer Truncation", "CVE"],
-    "ogImage": "https://locus-x64.github.io/images/posts/cve-2026-82522/og-image.png"
+    "ogImage": "https://locus-x64.cc/images/posts/cve-2026-82522/og-image.png"
   },
   {
     "id": "6",
@@ -17,7 +17,7 @@
     "date": "2026-06-22",
     "readingTime": 9,
     "tags": ["Reverse Engineering", "Baseband", "Vulnerability Research", "CVE"],
-    "ogImage": "https://locus-x64.github.io/images/posts/cve-2020-25279/og-image.jpg"
+    "ogImage": "https://locus-x64.cc/images/posts/cve-2020-25279/og-image.jpg"
   },
   {
     "id": "5",
@@ -27,7 +27,7 @@
     "date": "2026-03-04",
     "readingTime": 30,
     "tags": ["Exploit Development", "Technique"],
-    "ogImage": "https://locus-x64.github.io/images/posts/hijack-pidfd/og-image.png"
+    "ogImage": "https://locus-x64.cc/images/posts/hijack-pidfd/og-image.png"
   },
   {
     "id": "4",
